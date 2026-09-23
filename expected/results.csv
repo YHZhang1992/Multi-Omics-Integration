@@ -1,0 +1,3 @@
+rna_feature,protein_feature,n,pearson_correlation
+GENE1,PROT1,14,0.864059
+GENE2,PROT2,14,-0.902332

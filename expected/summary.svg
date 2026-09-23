@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+<rect width="100%" height="100%" fill="white"/>
+<text x="75" y="34" font-family="Liberation Sans,Arial" font-size="18" font-weight="bold">Multi-omics integration</text>
+<line x1="450.0" x2="450.0" y1="55" y2="270" stroke="#666666" stroke-width="1"/>
+<text x="75" y="86" font-family="Liberation Sans,Arial" font-size="11">GENE1</text>
+<rect x="450.0" y="72" width="339.94244357952505" height="18" fill="#D62728" opacity="0.88"/>
+<text x="794.942443579525" y="86" font-family="Liberation Sans,Arial" font-size="10">0.864</text>
+<text x="75" y="120" font-family="Liberation Sans,Arial" font-size="11">GENE2</text>
+<rect x="95.0" y="106" width="355.0" height="18" fill="#1F77B4" opacity="0.88"/>
+<text x="50.0" y="120" font-family="Liberation Sans,Arial" font-size="10">-0.902</text>
+</svg>
